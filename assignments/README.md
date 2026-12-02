@@ -8,6 +8,7 @@
 | С6. Планирование и прототип v0 | [`S6_403_sprint_and_prototype.md`](S6_403_sprint_and_prototype.md) | [`docs/05_delivery/work_plan.md`](../docs/05_delivery/work_plan.md) |
 | С7. AI Product Canvas | [`S7_403_ai_product_canvas.md`](S7_403_ai_product_canvas.md) | [`docs/06_ai_product/ai_solution_concept.md`](../docs/06_ai_product/ai_solution_concept.md) |
 | С8. CJM и требования | [`S8_403_cjm_and_requirements.md`](S8_403_cjm_and_requirements.md) | [`docs/02_user_research/customer_journey_map.md`](../docs/02_user_research/customer_journey_map.md) |
+| С9. Экономическая модель | [Excel: «Мой проект» и «План 12 месяцев»](S9_403_economic_model.xlsx) | [Тарифы и P&L](../docs/03_product_strategy/pilot_pricing.md), [TAM / SAM / SOM](../docs/03_product_strategy/market_sizing.md) |
 | С10. Метрики качества ML-моделей | [`notebooks/team_403_metrics.ipynb`](../notebooks/team_403_metrics.ipynb), данные [`data/raw/seminar_10/`](../data/raw/seminar_10/), зависимости [`notebooks/requirements.txt`](../notebooks/requirements.txt) | [`docs/07_analytics/ml_metrics.md`](../docs/07_analytics/ml_metrics.md) |
 
 ### С10 — кратко

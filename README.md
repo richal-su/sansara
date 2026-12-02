@@ -56,7 +56,7 @@ B2B-платформа Sansara загружает остатки и закупо
 
 ```text
 docs/          Документация и продуктовые артефакты
-assignments/   Материалы семинаров 5–8 и 10
+assignments/   Материалы семинаров 5–10
 notebooks/     Jupyter-ноутбуки с расчётами (С10: team_403_metrics.ipynb)
 data/          Исходные и обработанные данные (выгрузки из docx, CSV семинаров, таблицы расчётов)
 feedback/      Обратная связь и журнал доработок
@@ -75,6 +75,10 @@ mvp/           Описание MVP (исполняемый код пока от
 - Roadmap: [`docs/03_product_strategy/roadmap.md`](docs/03_product_strategy/roadmap.md)
 - AI/ML и архитектура: [`docs/06_ai_product/ai_solution_concept.md`](docs/06_ai_product/ai_solution_concept.md)
 - Продуктовые метрики и панель: [`docs/07_analytics/kpi_dashboard.md`](docs/07_analytics/kpi_dashboard.md)
+- [TAM, SAM, SOM и стоимость проблемы](docs/03_product_strategy/market_sizing.md)
+- [Тарифная модель пилота и результаты С9](docs/03_product_strategy/pilot_pricing.md)
+- [Расчёт семинара 9 в Excel](assignments/S9_403_economic_model.xlsx)
+- [Протокол интервью с компаниями](docs/02_user_research/interview_protocol.md)
 - Экономическое обоснование: [`docs/03_product_strategy/unit_economics.md`](docs/03_product_strategy/unit_economics.md)
 - Семинары 6–8: [план и прототип](assignments/S6_403_sprint_and_prototype.md), [AI Product Canvas](assignments/S7_403_ai_product_canvas.md), [CJM и требования](assignments/S8_403_cjm_and_requirements.md)
 - Учебный пример A/B-теста (смоделирован): [`docs/07_analytics/ab_test.md`](docs/07_analytics/ab_test.md)
